@@ -1,0 +1,2 @@
+# logReadercnc
+logreader
